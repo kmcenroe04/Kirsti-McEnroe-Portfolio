@@ -1,2 +1,2 @@
-# centrifuge
-Collection of projects, research, presentations, and reports showcasing BioE work
+# PID-Centrifuge-Project
+Design and prototyping of an Arduino-controlled centrifuge integrating PID control, optical sensing, and embedded systems.
